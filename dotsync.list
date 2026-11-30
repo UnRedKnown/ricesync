@@ -114,3 +114,4 @@ S~/.config/userscripts/
 X~/.config/fontconfig/fonts.conf.bak
 X~/.local/share/fonts/MapleMono/.uuid
 S/etc/security/faillock.conf
+X~/.config/pywalfox/config.json
