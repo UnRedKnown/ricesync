@@ -71,6 +71,8 @@ S/usr/local/bin/yazi-filemanager1
 S/usr/local/bin/unpack
 S/usr/local/bin/glass
 S/usr/local/bin/killwin
+S/usr/local/bin/limine-into
+S/usr/local/bin/sysd-into
 
 # ---- system ------------------------------------------------------------------
 S/etc/greetd/config.toml
