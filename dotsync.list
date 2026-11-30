@@ -30,6 +30,9 @@ X~/.config/kdeconnect/trusted_devices
 S~/Settings/
 S~/.local/share/applications/ouch-extract.desktop
 S~/.local/share/applications/onlyoffice-desktopeditors.desktop
+S~/Desktop/Mniej ważne/Plan/
+S~/.local/share/applications/schedule.desktop
+S~/.config/peek.conf
 
 # ---- look --------------------------------------------------------------------
 S~/.config/gtk-3.0/settings.ini
@@ -73,6 +76,7 @@ S/usr/local/bin/glass
 S/usr/local/bin/killwin
 S/usr/local/bin/limine-into
 S/usr/local/bin/sysd-into
+S/usr/local/bin/schedule
 
 # ---- system ------------------------------------------------------------------
 S/etc/greetd/config.toml
